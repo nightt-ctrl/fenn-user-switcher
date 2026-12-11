@@ -1,0 +1,9 @@
+id = "user-switcher"
+name = "User Switcher"
+icon = "users"
+size = "wide"
+mode = "live"
+run = ["bin/UserSwitcher.exe"]
+page_size = [430, 384]
+description = "View Windows accounts and switch securely at the Windows sign-in screen while keeping your apps open."
+version = "1.0.1"
