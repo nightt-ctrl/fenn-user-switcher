@@ -54,4 +54,4 @@ For marketplace submission, commit the unpacked folder, including the compiled e
 
 ## Credits
 
-Thanks to **@nicowookie** for helping test User Switcher!
+Tested by [https://fenn.click/u/itznico18](https://fenn.click/u/itznico18) (nicowookie. on discord)
